@@ -1,0 +1,13 @@
+streamlit
+pandas
+plotly
+supabase
+google-generativeai
+scikit-learn
+joblib
+xgboost
+networkx
+flask
+fastapi
+uvicorn
+python-dotenv

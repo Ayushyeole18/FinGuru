@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "AI Financial Guardrail",
+  "version": "1.0",
+  "description": "Intercepts e-commerce checkouts for AI review.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.amazon.in/*",
+    "*://*.amazon.com/*",
+    "*://*.flipkart.com/*",
+    "*://*.myntra.com/*",
+    "*://*.ajio.com/*",
+    "*://*.nykaa.com/*",
+    "*://*.tatacliq.com/*",
+    "*://*.meesho.com/*",
+    "*://*.croma.com/*",
+    "*://*.reliancedigital.in/*",
+    "*://*.apple.com/*",
+    "*://*.samsung.com/*",
+    "*://*.ebay.com/*"
+  ]
+}
